@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Task Money</title>
+</head>
+
+<body>
+
+<h2 id="money">Số dư: 0đ</h2>
+
+<button onclick="task()">Làm nhiệm vụ (+100đ)</button>
+
+<button onclick="withdraw()">Rút tiền</button>
+
+<script>
+
+let money = 0;
+
+function task(){
+    money += 100;
+    document.getElementById("money").innerText =
+    "Số dư: " + money + "đ";
+}
+
+function withdraw(){
+    if(money >= 2000){
+        alert("Rút tiền thành công");
+    }else{
+        alert("Chưa đủ 2000đ");
+    }
+}
+
+</script>
+
+</body>
+</html>
